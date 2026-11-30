@@ -351,11 +351,7 @@ namespace Content.Server.Communications
             title ??= comp.Title;
 
             if (comp.AnnounceSentBy)
-            {
                 msg.Text += "\n" + Loc.GetString("comms-console-announcement-sent-by") + " " + author;
-                if (msg.Tts != null) // LP edit - подпись и в отдельном тексте для TTS
-                    msg.Tts += "\n" + Loc.GetString("comms-console-announcement-sent-by") + " " + author; // LP edit
-            }
 
             if (comp.Global)
             {

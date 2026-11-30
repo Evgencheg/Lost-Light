@@ -239,3 +239,4 @@ guide-entry-gasses3 = Хозяйственные газы
 guide-entry-gasses4 = Продвинутые газы
 guide-entry-gasses5 = Редкие газы
 guide-entry-combustion-turbine = Газовая турбина
+guide-entry-bluespace-artillery = Блюспейс-артиллерия

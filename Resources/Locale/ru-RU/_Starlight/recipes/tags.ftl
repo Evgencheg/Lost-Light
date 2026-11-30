@@ -18,3 +18,5 @@ construction-graph-tag-remote-signaller = простой дистанционн�
 construction-graph-tag-remote-signaller-adv = продвинутый дистанционный сигнализатор
 
 drone-construction-guide-string = Вставьте левую и правую руки киборга в корпус дрона.
+
+construction-graph-tag-mining-hardsuit = шахтёрский скафандр

@@ -1,0 +1,9 @@
+ent-CrateSecurityScooterElectric = ящик с электросамокатом СБ
+    .desc = Стандартный электросамокат для задержания преступников или жалкая замена физкультуре. Скорее всего, и то и другое.
+    .suffix = { ent-CrateSecgear.suffix }
+ent-CrateCommandScooterElectricTurbo = ящик с турбоэлектросамокатом
+    .desc = Содержит турбоэлектросамокат с улучшенным мотором.
+    .suffix = { ent-CrateCommandSecure.suffix }
+ent-CrateSecurityNTV = ящик с квадроциклом НТ
+    .desc = Содержит роскошный квадроцикл.
+    .suffix = { ent-CrateSecgear.suffix }

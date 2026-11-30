@@ -1,0 +1,11 @@
+ent-CrateElectricScooter = ящик с электросамокатом
+    .desc = Содержит обычный электросамокат.
+ent-CrateMotorcycle = ящик с мотоциклом
+    .desc = Содержит мотоцикл.
+ent-CrateJanicart = ящик с уборочной машиной
+    .desc = Содержит уборочную машину, чтобы раз и навсегда покончить со следами.
+ent-CrateCommandScooterElectric = ящик с электросамокатом командования
+    .desc = Содержит электросамокат командования.
+    .suffix = { ent-CrateCommandSecure.suffix }
+ent-CrateUnicycle = ящик с моноциклом
+    .desc = Содержит моноцикл. Не увлекайтесь.

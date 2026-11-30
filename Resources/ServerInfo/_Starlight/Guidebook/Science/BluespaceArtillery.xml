@@ -1,60 +1,60 @@
 <Document>
-  # Bluespace Artillery
+  # Блюспейс-артиллерия
 
-  The Bluespace Artillery is a huge cannon that strikes any active navigation beacon, on this station or on another map. It fires a bluespace shell out of its bore, and a few seconds later, a large explosion goes off at the target, utterly decimating it.
-  It's also a target of the [color=#a4885c]Bluespace Artillery[/color] station goal, but it can be built and fired without one.
+  Блюспейс-артиллерия - огромная пушка, бьющая по любому включённому навигационному маяку, на этой станции или на другой карте. Она выпускает из ствола блюспейс-снаряд, и через несколько секунд в точке цели раздаётся мощный взрыв, не оставляющий от неё камня на камне.
+  Это также задача цели станции [color=#a4885c]Блюспейс-артиллерия[/color], но построить пушку и выстрелить из неё можно и без неё.
 
   <Box>
-    <GuideEntityEmbed Entity="BluespaceArtilleryGenerator" Caption="generator"/>
-    <GuideEntityEmbed Entity="BluespaceArtilleryFusor" Caption="fusor"/>
-    <GuideEntityEmbed Entity="BluespaceArtilleryBore" Caption="bore"/>
-    <GuideEntityEmbed Entity="ComputerBluespaceArtillery" Caption="control console"/>
+    <GuideEntityEmbed Entity="BluespaceArtilleryGenerator" Caption="генератор"/>
+    <GuideEntityEmbed Entity="BluespaceArtilleryFusor" Caption="фузор"/>
+    <GuideEntityEmbed Entity="BluespaceArtilleryBore" Caption="ствол"/>
+    <GuideEntityEmbed Entity="ComputerBluespaceArtillery" Caption="консоль управления"/>
   </Box>
 
-  ## Getting the boards
+  ## Получение плат
 
-  Research [color=#a4885c]Bluespace Artillery[/color] (Experimental, tier 3, needs Bluespace Manipulation). It unlocks four boards at the circuit imprinter:
-  - [color=#a4885c]Generator[/color]: 5 manipulators, 5 bluespace crystals, 10 HV cable.
-  - [color=#a4885c]Fusor[/color]: 10 bluespace crystals, 10 plasma.
-  - [color=#a4885c]Bore[/color]: 5 manipulators, 5 bluespace crystals, 10 plasteel.
-  - [color=#a4885c]Control console[/color]: a normal computer board.
+  Изучите [color=#a4885c]Блюспейс-артиллерию[/color] (Экспериментальное, 3 уровень, требует «Манипуляций с блюспейсом»). Она открывает четыре платы в принтере схем:
+  - [color=#a4885c]Генератор[/color]: 5 манипуляторов, 5 блюспейс-кристаллов, 10 ВВ-кабеля.
+  - [color=#a4885c]Фузор[/color]: 10 блюспейс-кристаллов, 10 плазмы.
+  - [color=#a4885c]Ствол[/color]: 5 манипуляторов, 5 блюспейс-кристаллов, 10 пластали.
+  - [color=#a4885c]Консоль управления[/color]: обычная компьютерная плата.
 
-  ## Picking a Spot
+  ## Выбор места
 
-  The finished cannon is [color=#a4885c]11 by 3 tiles[/color]. It lies horizontally and shoots east or west.
-  - Every tile of that area needs floor, with nothing solid anchored on it except the three parts. Clear out walls, tables and machines first.
-  - The bore end points the way the cannon fires. The shell flies about 65 tiles out of the bore and damages everything in its path, so aim the bore at space without any humanoid on path(any humanoid or structure will be annihilated).
-  - Run an [color=orange]HV cable[/color] under the fusor. While charging, the cannon draws up to [color=orange]3 MW[/color] until it has stored 180 MJ, which takes about a minute on a strong grid.
+  Собранная пушка занимает [color=#a4885c]11 на 3 тайла[/color]. Она лежит горизонтально и стреляет на восток или на запад.
+  - На каждом тайле этой области должен быть пол, и на нём не должно быть ничего твёрдого и закреплённого, кроме трёх частей. Сначала уберите стены, столы и машины.
+  - Ствол указывает направление выстрела. Снаряд пролетает от ствола около 65 тайлов и повреждает всё на своём пути, так что направьте ствол в космос, где никого нет (любой гуманоид или постройка на пути будут уничтожены).
+  - Проложите под фузором [color=orange]ВВ-кабель[/color]. Во время зарядки пушка потребляет до [color=orange]3 МВт[/color], пока не накопит 180 МДж, - в мощной сети это занимает около минуты.
 
-  ## Assembly
+  ## Сборка
 
-  1. Build the three machines in [color=#a4885c]one horizontal row[/color] with the fusor in the middle: generator on one side, bore on the other. They do not need to touch, but they must share the same row and be anchored.
+  1. Постройте три машины в [color=#a4885c]один горизонтальный ряд[/color], фузор посередине: генератор с одной стороны, ствол с другой. Касаться друг друга им не нужно, но они должны стоять в одном ряду и быть закреплены.
 
-  2. Build the control console anywhere nearby but not in 11x3 area because it will be counted as anchored machine.
+  2. Постройте консоль управления где-нибудь рядом, но не в области 11x3, иначе она будет считаться закреплённой машиной.
 
-  3. With a [color=#a4885c]multitool[/color], link the fusor to the generator, the bore and the control console.
+  3. [color=#a4885c]Мультитулом[/color] свяжите фузор с генератором, стволом и консолью управления.
 
-  4. Open the console and press [color=#a4885c]Assemble artillery[/color]. The parts merge into the cannon.
+  4. Откройте консоль и нажмите [color=#a4885c]Собрать артиллерию[/color]. Части сольются в пушку.
 
-  A console that lost its link finds an assembled cannon within 15 tiles when opened.
+  Консоль, потерявшая связь, при открытии сама находит собранную пушку в радиусе 15 тайлов.
 
-  ## Firing
+  ## Стрельба
 
-  1. Pick a target from the list on the left. Targets are grouped by grid or map. Every enabled navigation beacon shows up, and so does the test range while the goal is active.
+  1. Выберите цель в списке слева. Цели сгруппированы по гридам или картам. В списке появляется каждый включённый навигационный маяк, а пока цель станции активна - и полигон.
 
-  2. Picking a target starts charging. You can also start and stop charging by hand.
+  2. Выбор цели запускает зарядку. Начинать и останавливать зарядку можно и вручную.
 
-  3. When the bar is full, press [color=red]FIRE[/color], then [color=red]Confirm fire[/color].
+  3. Когда шкала заполнится, нажмите [color=red]ОГОНЬ[/color], затем [color=red]Подтвердить выстрел[/color].
 
-  After a shot the cannon needs [color=#a4885c]5 minutes[/color] to recalibrate before it can charge again.
+  После выстрела пушке нужно [color=#a4885c]5 минут[/color] на перекалибровку, прежде чем её можно будет снова зарядить.
 
-  ## Rules and Limits
+  ## Правила и ограничения
 
-  - Central Command cannot be targeted, and shells that land there do not explode.
-  - If the target moves before the shell lands, the explosion follows it, as long as the target still exists.
+  - По Центральному командованию стрелять нельзя, а снаряды, упавшие там, не взрываются.
+  - Если цель сдвинется до падения снаряда, взрыв последует за ней, пока цель существует.
 
-  ## Station Goal
+  ## Цель станции
 
-  When command picks the Bluespace Artillery goal, Central Command sets up a small test range on its own map. Ships cannot fly there, but it appears in the target list under [color=#a4885c]Test ranges[/color].
-  Destroy it with one shot to complete the goal.
+  Когда командование выбирает цель «Блюспейс-артиллерия», Центральное командование разворачивает небольшой полигон на своей карте. Корабли туда долететь не могут, но он появляется в списке целей в разделе [color=#a4885c]Полигоны[/color].
+  Уничтожьте его одним выстрелом, чтобы выполнить цель.
 </Document>

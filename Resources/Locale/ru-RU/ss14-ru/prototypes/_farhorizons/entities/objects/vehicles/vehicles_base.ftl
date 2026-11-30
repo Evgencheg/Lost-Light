@@ -1,0 +1,11 @@
+ent-BaseVehicle = { "" }
+    .desc = { "" }
+ent-BaseVehicleRideable = транспорт
+    .desc = { ent-BaseVehicle.desc }
+ent-BaseVehicleRideableDamageable = повреждаемый транспорт
+    .desc = { ent-BaseVehicleRideable.desc }
+ent-VehicleUnicycle = моноцикл
+    .desc = У него всего одно колесо!
+ent-VehicleUnicycleFolded = { ent-VehicleUnicycle }
+    .desc = { ent-VehicleUnicycle.desc }
+    .suffix = Сложенный

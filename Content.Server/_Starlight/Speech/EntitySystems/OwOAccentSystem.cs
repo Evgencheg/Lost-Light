@@ -68,11 +68,7 @@ public sealed class OwOAccentSystem : EntitySystem
         }
         // LP edit start
         message.Text = ReplaceRussianWords(message.Text);
-        message.Tts = ReplaceRussianWords(message.Tts ?? message.Text);
-        // LP edit end
-        // LP edit start - замена букв и в тексте для TTS
         message.Text = ReplaceLetters(message.Text);
-        message.Tts = ReplaceLetters(message.Tts ?? message.Text);
         // LP edit end
 
         return message;

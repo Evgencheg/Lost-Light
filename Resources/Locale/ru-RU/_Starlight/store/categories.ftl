@@ -57,3 +57,4 @@ store-category-salvage-mercenary-equipment = Мусорщик
 store-category-salvage-cybernetics = Кибернетика
 store-category-mining-equipment = Снаряжение
 store-category-mining-consumeables = Расходники
+store-category-vehicles = Транспорт

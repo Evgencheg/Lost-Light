@@ -53,7 +53,7 @@ public sealed partial class TTSSystem
             if (streams.Count == 0)
                 return;
 
-            var voice = GetOrAssignVoice(source);
+            var voice = ResolveSpeakerVoice(source); // LP edit - голос с учётом голосовой маски
             await foreach (var chunk in _client.GenerateTTS(CleanText(text), voice, TTSEffect.Radio))
             {
                 foreach (var (id, filter) in streams)

@@ -445,9 +445,6 @@ uplink-stimpack-desc = Легендарный химический коктей�
 uplink-stimkit-name = Набор инъекторов гиперзина
 uplink-stimkit-desc = Аптечка, содержащая 6 микроинъекторов гиперзина, каждый из которых содержит дозу гиперзина на 15 секунд.
 
-uplink-syndicate-segway-crate-name = Сегвей Синдиката
-uplink-syndicate-segway-crate-desc = Будьте врагом корпорации на стиле.
-
 uplink-syndicate-sponge-box-name = Коробка губок Синдиката
 uplink-syndicate-sponge-box-desc = Коробка с 6 губками Синдиката, замаскированными под обезьяньи кубики, которые при контакте с водой превращаются в различных злобных диких животных.
 

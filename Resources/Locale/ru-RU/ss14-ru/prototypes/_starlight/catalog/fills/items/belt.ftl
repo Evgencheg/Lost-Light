@@ -45,3 +45,6 @@ ent-ClothingBeltGreenshieldFilled = { ent-ClothingBeltGreenshield }
 ent-ClothingBeltHolsterColdCase = { ent-ClothingBeltHolster }
     .desc = { ent-ClothingBeltHolster.desc }
     .suffix = Заполненный
+ent-ClothingBeltCargoFilledMining = { ent-ClothingBeltCargo }
+    .desc = { ent-ClothingBeltCargo.desc }
+    .suffix = Шахтёр

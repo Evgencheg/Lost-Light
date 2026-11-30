@@ -14,7 +14,6 @@ using Content.Shared.Radio;
 using Content.Shared.Radio.Components;
 using Content.Shared.Radio.EntitySystems;
 using Content.Shared.Speech;
-using Content.Shared._Starlight.Speech;
 using Content.Shared.Speech.Components;
 using Robust.Shared.Prototypes;
 using Content.Shared.Power.EntitySystems;
@@ -222,20 +221,19 @@ public sealed partial class RadioDeviceSystem : SharedRadioDeviceSystem
 
         // log to chat so people can identity the speaker/source, but avoid clogging ghost chat if there are many radios
         var message = args.OriginalChatMsg.Message;
-        var tts = args.Tts ?? message; // LP edit
         if (receiverComp != null)
-        {
             message = StationRadioServerSystem.Garble(message, receiverComp.Interference, _random);
-            tts = message; // LP edit - помехи слышны и в озвучке
-        }
-        _chat.TrySendInGameICMessage(uid, new SpeechMessage { Text = message, Tts = tts }, // LP edit
+        _chat.TrySendInGameICMessage(uid, message,
             chatType,
             transmitRange,
             nameOverride: name, checkRadioPrefix: false,
             languageOverride: args.Language);
-        // Starlight - end
+        // Starlight - End
 
-        _tts.PlayRelayedSpeech(uid, args.MessageSource, tts, args.Language, chatType == InGameICChatType.Whisper, TTSEffect.Walkie); // LP edit - интерком и ручная рация говорят голосом говорящего
+        // LP edit start - интерком и ручная рация говорят голосом говорящего; станционное радио озвучивает StationRadioVoiceSystem, иначе голос звучит дважды
+        if (receiverComp == null)
+            _tts.PlayRelayedSpeech(uid, args.MessageSource, message, args.Language, chatType == InGameICChatType.Whisper, TTSEffect.Walkie);
+        // LP edit end
     }
 
     private void OnIntercomEncryptionChannelsChanged(Entity<IntercomComponent> ent, ref EncryptionChannelsChangedEvent args)

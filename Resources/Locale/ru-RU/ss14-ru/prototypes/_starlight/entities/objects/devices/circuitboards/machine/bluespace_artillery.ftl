@@ -1,0 +1,9 @@
+ent-BluespaceArtilleryGeneratorMachineCircuitboard = машинная плата артиллерийского генератора
+    .desc = Машинная печатная плата для задней секции блюспейс-артиллерии.
+    .suffix = { ent-BaseMachineCircuitboard.suffix }
+ent-BluespaceArtilleryFusorMachineCircuitboard = машинная плата артиллерийского фузора
+    .desc = Машинная печатная плата для средней секции блюспейс-артиллерии.
+    .suffix = { ent-BaseMachineCircuitboard.suffix }
+ent-BluespaceArtilleryBoreMachineCircuitboard = машинная плата артиллерийского ствола
+    .desc = Машинная печатная плата для передней секции блюспейс-артиллерии.
+    .suffix = { ent-BaseMachineCircuitboard.suffix }

@@ -1,0 +1,10 @@
+ent-ActionTurnKeys = Повернуть ключ
+    .desc = Поверните ключ, чтобы завести или заглушить транспорт
+ent-ActionVehicleHorn = Хонк
+    .desc = Хонк!
+ent-ActionVehicleToggleSecuritySiren = Переключить сирену СБ
+    .desc = Включает и выключает сирену СБ.
+ent-ActionToggleTrunk = Отпереть/запереть багажник
+    .desc = { ent-BaseAction.desc }
+ent-ActionVehicleFanToggle = Переключить систему жизнеобеспечения
+    .desc = Начать вентиляцию воздуха из внешней атмосферы с газовым баллоном в качестве резерва.

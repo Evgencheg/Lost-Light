@@ -12,6 +12,7 @@ bluespace-harvester-output = Выход
 bluespace-harvester-available-points = Доступные очки:
 bluespace-harvester-total-points = Всего очков:
 bluespace-harvester-buy = Купить
+bluespace-harvester-cost = { $cost } оч.
 
 # Portal announcement
 bluespace-harvester-portal-warning = ПРЕДУПРЕЖДЕНИЕ: обнаружен блюспейс-разлом! Из разлома появляются враждебные сущности. Работа блюспейс-сборщика приостановлена до закрытия разлома.

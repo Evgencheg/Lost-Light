@@ -1,0 +1,10 @@
+ent-VehicleWheelchairBlue = синяя инвалидная коляска
+    .desc = { ent-VehicleWheelchair.desc }
+ent-VehicleWheelchairBlueFolded = { ent-VehicleWheelchairBlue }
+    .desc = { ent-VehicleWheelchairBlue.desc }
+    .suffix = Сложенная
+ent-VehicleWheelchairRed = красная инвалидная коляска
+    .desc = { ent-VehicleWheelchair.desc }
+ent-VehicleWheelchairRedFolded = { ent-VehicleWheelchairRed }
+    .desc = { ent-VehicleWheelchairRed.desc }
+    .suffix = Сложенная

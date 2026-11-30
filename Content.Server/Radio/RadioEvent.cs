@@ -17,8 +17,7 @@ public readonly record struct RadioReceiveEvent(
     ChatMessage LanguageObfuscatedChatMsg,
     LanguagePrototype Language,
     EntityUid RadioSource,
-    List<EntityUid> Receivers,
-    string? Tts = null // LP edit - текст для TTS, null - как в чате
+    List<EntityUid> Receivers
     ); // Starlight
 
 /// <summary>

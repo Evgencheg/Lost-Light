@@ -56,3 +56,8 @@ research-technology-modular-hud-modules-industrial-t2 = Продвинутые �
 research-technology-modular-hud-modules-arsenal-t1 = Охранные модули визора
 research-technology-modular-hud-modules-arsenal-t2 = Продвинутые охранные модули визора
 research-technology-modular-hud-modules-medical-t2 = Медицинские модули визора
+
+# Far Horizons
+research-technology-vehicle-basic-parts = Базовые детали транспорта
+research-technology-vehicle-advanced-parts = Продвинутые детали транспорта
+research-technology-vehicle-security-parts = Детали транспорта СБ

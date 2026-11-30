@@ -63,12 +63,7 @@ namespace Content.Server.Speech.EntitySystems
                     return "";
                 var replacementId = _random.Pick(prototype.FullReplacements);
                 var replacement = msg.Text = _loc.GetString(replacementId);
-                // LP edit start - без отдельной TTS-фразы TTS продолжает следовать за текстом
-                if (_loc.TryGetString(replacementId + "-tts", out var ttsRep))
-                    msg.Tts = ttsRep;
-                else if (msg.Tts != null)
-                    msg.Tts = replacement;
-                // LP edit end
+                msg.Tts = _loc.TryGetString(replacementId + "-tts", out var ttsRep) ? ttsRep : replacement;
                 return msg;
             }
 
@@ -76,12 +71,8 @@ namespace Content.Server.Speech.EntitySystems
             // All replaced words placed in the final message are placed here as dashes (___) with the same length.
             // The regex search goes through this buffer message, from which the already replaced words are crossed out,
             // ensuring that the replaced words cannot be replaced again.
-            // LP edit start - пока TTS следует за текстом, не отрываем его: иначе следующие акценты не дойдут до TTS
-            var ttsSource = msg.Tts ?? (prototype.TTSWordReplacements != null ? msg.Text : null);
             msg.Text = ApplyWordReplacements(msg.Text, false);
-            if (ttsSource != null)
-                msg.Tts = ApplyWordReplacements(ttsSource, true);
-            // LP edit end
+            msg.Tts = ApplyWordReplacements(msg.Tts ?? msg.Text, true);
 
             return msg;
 
@@ -136,7 +127,7 @@ namespace Content.Server.Speech.EntitySystems
 
             if (!cache.TryGetValue(prototype.ID, out var replacements))
             {
-                replacements = GenerateCachedReplacements(isTts ? prototype.TTSWordReplacements ?? prototype.WordReplacements : prototype.WordReplacements); // LP edit - без TTS-списка берём обычные замены
+                replacements = GenerateCachedReplacements(isTts ? prototype.TTSWordReplacements : prototype.WordReplacements);
                 cache.Add(prototype.ID, replacements);
             }
 
@@ -163,7 +154,6 @@ namespace Content.Server.Speech.EntitySystems
         private void OnPrototypesReloaded(PrototypesReloadedEventArgs obj)
         {
             _cachedReplacements.Clear();
-            _cachedTTSReplacements.Clear(); // LP edit
         }
     }
 }

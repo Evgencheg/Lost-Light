@@ -1,5 +1,7 @@
+ghost-gui-respawn-button = Возродиться
 ghost-gui-new-life-button = Новая жизнь
 ghost-gui-character-editor-button = Редактор персонажа
+ghost-gui-shift-time = Время смены: { $hours } ч { $minutes } мин
 ghost-new-life-window-title = Новая жизнь (осталось появлений: { $remainingLives } из { $maxLives })
 ghost-new-life-window-title-cooldown = Новая жизнь (на перезарядке! осталось { $time })
 ghost-new-life-unavailable = потерян
