@@ -1,4 +1,4 @@
-﻿using Content.Shared.Tag;
+using Content.Shared.Tag;
 
 // ReSharper disable once CheckNamespace
 namespace Content.Server.Xenoarchaeology.Equipment.Systems;
