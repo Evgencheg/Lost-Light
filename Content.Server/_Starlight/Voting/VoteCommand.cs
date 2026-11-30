@@ -1,4 +1,4 @@
-﻿using System.Linq;
+using System.Linq;
 using Content.Shared._Starlight.Commands;
 using Content.Server._Starlight.Toolshed;
 using Content.Server.Administration;

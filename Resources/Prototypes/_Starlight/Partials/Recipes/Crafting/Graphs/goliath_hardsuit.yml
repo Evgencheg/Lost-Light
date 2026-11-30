@@ -1,4 +1,4 @@
-﻿- type: !PartialOnly constructionGraph
+- type: !PartialOnly constructionGraph
   id: HardsuitGoliath
   graph: !Clear
   - node: start
