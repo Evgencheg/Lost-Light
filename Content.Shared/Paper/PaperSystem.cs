@@ -484,9 +484,9 @@ public sealed partial class PaperSystem : EntitySystem
     private void UpdateUserInterface(Entity<PaperComponent> entity) => _uiSystem.SetUiState(entity.Owner, PaperUiKey.Key, new PaperBoundUserInterfaceState(entity.Comp.Content, entity.Comp.StampedBy, entity.Comp.Mode, entity.Comp.ExtendedMarkup)); // Starlight-edit
 
     # region Starlight
-    
+
     private static readonly Regex RegexSignatureParens = new(@"^(.+?)(?:\s*\(.*\))+$", RegexOptions.Compiled);
-    
+
     /// <summary>
     /// Sanitizes an entity's name into a proper signature by stripping any trailing parenthesized text.
     /// </summary>
