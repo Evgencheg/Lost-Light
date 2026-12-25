@@ -10,6 +10,3 @@ ent-ZXATankEmpty = баллон ZXA
 ent-ZXATankFilled = { ent-ZXATankEmpty }
     .desc = { ent-ZXATankEmpty.desc }
     .suffix = Заполненный
-ent-MechAirTankFilled = { ent-MechAirTank }
-    .desc = { ent-MechAirTank.desc }
-    .suffix = Заполненный

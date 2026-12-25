@@ -33,8 +33,6 @@ construction-graph-tag-sun-glasses = солнцезащитные очки
 construction-graph-tag-security-helmet = шлем СБ
 
 # materials
-construction-graph-tag-manipulator = модульная машинная часть
-construction-graph-tag-voice-trigger = голосовой триггер
 construction-graph-tag-signal-trigger = сигнальный триггер
 construction-graph-tag-proximity-sensor = датчик движения
 construction-graph-tag-glass-shard = осколок стекла
@@ -92,41 +90,6 @@ construction-graph-tag-pink-carpet = розовый ковёр
 construction-graph-tag-purple-carpet = фиолетовый ковёр
 construction-graph-tag-red-carpet = красный ковёр
 construction-graph-tag-white-carpet = белый ковёр
-
-# mechs
-construction-graph-tag-hamtr-central-control-module = центральный модуль управления ХАМЯК
-construction-graph-tag-hamtr-peripherals-control-module = модуль управления периферией ХАМЯК
-construction-graph-tag-honk-central-control-module = центральный модуль управления Х.О.Н.К.
-construction-graph-tag-honk-peripherals-control-module = модуль управления периферией Х.О.Н.К.
-construction-graph-tag-honk-weapon-control-and-targeting-module = модуль управления огнём Х.О.Н.К.
-construction-graph-tag-ripley-central-control-module = центральный модуль управления Рипли
-construction-graph-tag-ripley-peripherals-control-module = модуль управления периферией Рипли
-
-# SL Start
-
-construction-graph-tag-exosuit-air-tank = воздушный баллон экзокостюма
-construction-graph-tag-exosuit-thruster = двигатель экзокостюма
-
-construction-graph-tag-exosuit-upgrade-kit = набор улучшения экзокостюма
-construction-graph-tag-paddy-conversion-kit = набор переделки в Пэдди
-
-construction-graph-tag-gygax-central-control = центральный модуль управления Гигакса
-construction-graph-tag-gygax-peripherals-control = модуль управления периферией Гигакса
-construction-graph-tag-gygax-weapon-targeting = модуль управления оружием и наведения Гигакса
-construction-graph-tag-gygax-armor-plates = бронеплиты Гигакса
-
-construction-graph-tag-durand-central-control = центральный модуль управления Дюранда
-construction-graph-tag-durand-peripherals-control = модуль управления периферией Дюранда
-construction-graph-tag-durand-weapon-targeting = модуль управления оружием и наведения Дюранда
-construction-graph-tag-durand-armor-plates = бронеплиты Дюранда
-
-construction-graph-tag-clarke-central-control = центральный модуль управления Кларка
-construction-graph-tag-clarke-peripherals-control = модуль управления периферией Кларка
-
-construction-graph-tag-ripley-central-control = центральный модуль управления Рипли
-construction-graph-tag-ripley-peripherals-control = модуль управления периферией Рипли
-
-# SL End
 
 # structures
 construction-graph-tag-door-electronics-circuit-board = микросхема шлюза

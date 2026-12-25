@@ -21,7 +21,9 @@ borg-ui-menu-title = Интерфейс киборга
 borg-ui-charge-label = Заряд: { $charge }%
 borg-ui-no-brain = Мозг отсутствует
 borg-ui-remove-battery = Извлечь
-borg-ui-modules-label = Модули:
+# Starlight start
+borg-ui-modules-label = Стандартные модули:
+# Starlight end
 borg-ui-module-counter = { $actual }/{ $max }
 
 # Transponder

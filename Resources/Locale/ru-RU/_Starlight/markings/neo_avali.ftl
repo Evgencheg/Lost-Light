@@ -15,6 +15,8 @@ marking-NeoAvaliLEDFacePenta = Пятиточечные светодиоды а�
 marking-NeoAvaliLEDFacePenta-penta = Пятиточечные светодиоды авали
 marking-NeoAvaliLEDFaceSun = Солнечные светодиоды авали
 marking-NeoAvaliLEDFaceSun-sun = Солнечные светодиоды авали
+marking-NeoAvaliLEDFaceBasic = Упрощённые светодиоды авали
+marking-NeoAvaliLEDFaceBasic-face = Упрощённые светодиоды авали
 
 # Visors
 marking-NeoAvaliVisorLightless = Визор авали без подсветки

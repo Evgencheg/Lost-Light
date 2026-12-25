@@ -12,7 +12,6 @@ bounty-item-weapons = Макаров/Финка/Мосин
 bounty-item-keg = Бочонок-бомба
 bounty-item-cloning = Плата клонирования
 bounty-item-dragon = Мясо дракона
-bounty-item-reactor = Реакторы экспедиционных мехов
 bounty-item-akms = АКМС
 
 bounty-item-cotton-cake = Хлопковый торт

@@ -174,12 +174,6 @@ uplink-reinforcement-radio-nukeops-desc =  Телепортирует в кач�
 uplink-reinforcement-radio-assault-cyborg-name = Телепорт штурмового киборга Синдиката
 uplink-reinforcement-radio-assault-cyborg-desc = Вызывает по рации штурмового киборга Синдиката, оснащённого модифицированным L6, двойным энергомечом и базовым набором для взлома.
 
-uplink-mech-teleporter-heavy-name = Телепорт тяжёлого меха
-uplink-mech-teleporter-heavy-desc = Содержит тяжело бронированный мех Cybersun со встроенной цепной пилой, Ultra AC-2, LBX AC 10 «Дробовик», ракетной установкой BRM-6 и тесла-пушкой P-X.
-
-uplink-mech-teleporter-assault-name = Телепорт штурмового меха
-uplink-mech-teleporter-assault-desc = Содержит лёгкобронированный мех Cybersun со встроенной цепной пилой, LBX AC 10 «Дробовик», лёгкой ракетной установкой SRM-8 и тесла-пушкой P-X.
-
 uplink-stealth-box-name = Стелс-коробка
 uplink-stealth-box-desc = Ящик, оснащённый технологией невидимости. Пробирайтесь незамеченными, но не двигайтесь слишком быстро, иначе вы раскроете себя!
 

@@ -12,7 +12,6 @@ salv-job-board-name-BountySalvageCommieWeapons = Базовое коммунис
 salv-job-board-name-BountySalvageKeg = Бочонок с ядерной бомбой
 salv-job-board-name-BountySalvageCloning = Плата клонирования
 salv-job-board-name-BountySalvageDragon = Мясо дракона
-salv-job-board-name-BountySalvageReactor = Экспедиционные реакторы
 salv-job-board-name-BountySalvageAKMS = АКМС
 
 bounty-description-salvage-raw-xeno-meat = Современный Железный шеф запросил уникальные белки, чтобы создать новое коронное блюдо. Давайте отправим им лучшее, что найдём!
@@ -23,7 +22,6 @@ bounty-description-salvage-bandolier = У нас есть один коллек�
 bounty-description-salvage-commie-id = Опять этот коллекционер атрибутики СССП, он доходит вплоть до ID-карты, давайте достанем ему несколько, чтобы его ролевая игра была на высоте.
 bounty-description-salvage-vodkizine = Совет директоров требует качественный напиток для тостов на ближайшем совещании по квартальным отчётам. Смотрите не расплескайте!
 bounty-description-salvage-akms = Нам заказали мощное советское оружие для не вполне законной операции. Не задавайте вопросов, просто добудьте стволы.
-bounty-description-salvage-reactor = Местная ячейка боевиков хорошо платит за экспедиционные реакторы. Не подведите их.
 bounty-description-salvage-dragon = Наш Железный шеф просит мясо поэкзотичнее, чем могут дать обычные ксеносы. Не дайте ему укусить вас первым.
 bounty-description-salvage-cloning = Отделу предотвращения потерь нужны компоненты клонирования, чтобы заменить недавно пропавшего клиента.
 bounty-description-salvage-keg = Скоро ежегодное совещание по сокращению расходов, и им нужен достойный запас выпивки.

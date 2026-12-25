@@ -49,6 +49,7 @@ chat-emote-msg-hum = напевает
 chat-emote-msg-glub = глюбает
 chat-emote-msg-arf = гавкает
 chat-emote-msg-blink = моргает
+chat-emote-msg-deathgaspipc = падает с металлическим стуком: { POSS-ADJ($entity) } светодиодные глаза гаснут, а вентиляторы затихают...
 chat-emote-msg-drool = пускает слюни.
 
 # Emote binding

@@ -4,3 +4,5 @@ reagent-dispenser-component-cannot-fit-message = Контейнер не вме�
 # Plumbing valve
 reagent-dispenser-window-valve-open = Клапан: открыт
 reagent-dispenser-window-valve-closed = Клапан: закрыт
+
+reagent-dispenser-energy-display = Энергия: { $amount }%

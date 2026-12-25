@@ -1,8 +1,8 @@
 ent-MobElder = старейшина
-    .desc = { ent-SimpleSpaceMobBase.desc }
+    .desc = Либо он мёртв, либо вы стоите слишком близко.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 ent-MobWorm = червь
-    .desc = { ent-SimpleSpaceMobBase.desc }
+    .desc = Странная мелкая тварь.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 ent-ActionMobBlink = Мигание
     .desc = Телепортироваться в указанное место.

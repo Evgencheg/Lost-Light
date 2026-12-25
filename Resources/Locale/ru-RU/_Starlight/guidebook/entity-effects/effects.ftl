@@ -17,3 +17,17 @@ entity-effect-guidebook-regrow-doll-shell =
         [1] Отращивает
         *[other] отращивают
     } одну часть панциря
+
+entity-effect-guidebook-percent-health-change =
+    { $chance ->
+        [1] { $healsordeals ->
+                [heals] Равномерно исцеляет
+                [deals] Равномерно наносит
+                *[both] Равномерно изменяет здоровье на
+            }
+        *[other] { $healsordeals ->
+                [heals] равномерно исцеляют
+                [deals] равномерно наносят
+                *[both] равномерно изменяют здоровье на
+            }
+    } { $changes }

@@ -47,6 +47,7 @@ starlight-health-analyzer-window-time-justnow = Только что
 starlight-health-analyzer-window-time-under-minute = менее 1 мин.
 starlight-health-analyzer-window-time-in-minutes = через ~{ $minutes } мин.
 starlight-health-analyzer-window-time-since-minutes = ~{ $minutes } мин. назад
+starlight-health-analyzer-window-entity-battery-text = Батарея
 
 starlight-health-analyzer-window-entity-unrevivable-text = [bold]Дефибрилляция невозможна[/bold]
 starlight-health-analyzer-abnormality-open-incisions = Открытые разрезы
@@ -60,3 +61,7 @@ starlight-health-analyzer-abnormality-unconscious = [bold]Без сознани�
 starlight-health-analyzer-abnormality-catatonic = [bold]Кататония[/bold]
 starlight-health-analyzer-abnormality-hollow = [bold]Опустошён[/bold]
 starlight-health-analyzer-abnormality-extreme-bleeding = Сильное кровотечение
+starlight-health-analyzer-abnormality-out-of-power = [bold]Нет заряда[/bold]
+starlight-health-analyzer-abnormality-no-power-cell = [bold]Нет батареи[/bold]
+starlight-health-analyzer-abnormality-system-locked = [bold]Система заблокирована[/bold]
+starlight-health-analyzer-abnormality-requires-reboot = [bold]Требуется перезагрузка[/bold]

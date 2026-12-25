@@ -214,6 +214,7 @@ cosmiccult-entropy-inserted = Вы вливаете { $count } энтропии 
 cosmiccult-entropy-unavailable = Сейчас вы не можете этого сделать.
 cosmiccult-astral-ascendant = { $name }, Вознёсшийся
 cosmiccult-astral-minion = { $name }, Злобный
+cosmiccult-astral-ghost = { $name }, Заблудший
 cosmiccult-gear-pickup = Вы чувствуете, как распадаетесь, пока держите { $ITEM }!
 
 cosmiccult-silicon-subverted-briefing =

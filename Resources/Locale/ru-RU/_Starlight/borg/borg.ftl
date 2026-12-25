@@ -54,3 +54,6 @@ borg-reset-chassis-popup = { CAPITALIZE($name) } возвращается к п�
 borg-type-unselected-transponder = киборг
 borg-type-unselected-name = Не выбрано
 borg-type-unselected-desc = Пустое шасси, для которого ещё не выбран тип.
+
+# Modules
+borg-ui-swappable-modules-label = Сменные модули:

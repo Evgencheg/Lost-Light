@@ -1,28 +1,42 @@
 {
-  "version": 1,
-  "license": "CC-BY-SA-3.0",
-  "copyright": "baltdev, based on originals by Darkrell",
-  "size": {
-    "x": 32,
-    "y": 32
-  },
-  "states": [
-    {
-      "name": "abyss1",
-      "delays": [[1.6, 0.6, 1.6, 0.6]]
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "baltdev, based on originals by Darkrell",
+    "size": {
+        "x": 32,
+        "y": 32
     },
-    {
-      "name": "abyss2"
-    },
-    {
-      "name": "abyss3",
-      "delays": [[2, 2, 2, 2]]
-    },
-    {
-      "name": "abyss4"
-    },
-    {
-      "name": "abyss5"
-    }
-  ]
+    "states": [
+        {
+            "name": "abyss1",
+            "delays": [
+                [
+                    1.6,
+                    0.6,
+                    1.6,
+                    0.6
+                ]
+            ]
+        },
+        {
+            "name": "abyss2"
+        },
+        {
+            "name": "abyss3",
+            "delays": [
+                [
+                    2,
+                    2,
+                    2,
+                    2
+                ]
+            ]
+        },
+        {
+            "name": "abyss4"
+        },
+        {
+            "name": "abyss5"
+        }
+    ]
 }
