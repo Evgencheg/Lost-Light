@@ -83,22 +83,24 @@ ProtoLagomorphVisor: NeoLagomorphVisor
 ProtoLagomorphLEDFace: NeoLagomorphLEDFace
 
 # Renames Thaven and Lagomorph undergarment markings to standard convention
-UnderwearBriefsT: UndergarmentBottomBriefsThaven
-UnderwearDefaultT: UndergarmentBottomBoxersThaven
-UnderwearLowridersT: UndergarmentBottomLowridersThaven
-UnderwearSatinT: UndergarmentBottomSatinThaven
-UnderwearTangaT: UndergarmentBottomTangaThaven
-UndergarmentTopBinderT: UndergarmentTopBinderThaven
-UndershirtBraClassicT: UndergarmentTopBraClassicThaven
-UndershirtBraSportsT: UndergarmentTopSportsbraThaven
-UndershirtBraStraplessT: UndergarmentTopBraStraplessThaven
-UndershirtDefaultT: UndergarmentTopUndershirtThaven
-UndershirtGrossSleevelessT: UndergarmentTopGrossSleevelessThaven
-UndershirtNanotrasenT: UndergarmentTopNanotrasenThaven
-UndershirtRolledT: UndergarmentTopRolledThaven
+# LP edit start - бельё вырезано цензурой, без null падает запуск
+UnderwearBriefsT: null
+UnderwearDefaultT: null
+UnderwearLowridersT: null
+UnderwearSatinT: null
+UnderwearTangaT: null
+UndergarmentTopBinderT: null
+UndershirtBraClassicT: null
+UndershirtBraSportsT: null
+UndershirtBraStraplessT: null
+UndershirtDefaultT: null
+UndershirtGrossSleevelessT: null
+UndershirtNanotrasenT: null
+UndershirtRolledT: null
 
-LagomorphBinderTop: UndergarmentTopBinderLagomorph
-LagomorphBraTop: UndergarmentTopBraLagomorph
-LagomorphTankTop: UndergarmentTopTanktopLagomorph
-LagomorphBoxers: UndergarmentBottomBoxersLagomorph
-LagomorphPanties: UndergarmentBottomPantiesLagomorph
+LagomorphBinderTop: null
+LagomorphBraTop: null
+LagomorphTankTop: null
+LagomorphBoxers: null
+LagomorphPanties: null
+# LP edit end

@@ -65,6 +65,9 @@
     - GalacticCommon
     - Nekomimetic
     - Cat
+  - type: Absorbable
+  - type: Hunger
+  - type: Thirst
   - type: Icon
     sprite: _Corvax/Mobs/Species/Tajaran/parts.rsi
     state: full

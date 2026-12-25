@@ -1,4 +1,4 @@
-# Таяры: общие маркировки с вульпканинами и запись в гайдбуке рас
+# Таяры: общие маркировки с вульпканинами, запись в гайдбуке рас и кислородный набор
 
 - type: !PartialOnly marking
   id: !type:CreateVariants
@@ -40,3 +40,13 @@
   id: Species
   children:
   - Tajaran
+
+- type: !PartialOnly loadoutEffectGroup
+  id: !type:CreateVariants
+    values:
+    - OxygenBreather
+    - OxygenBreatherMime
+  effects:
+  - !CombineIndex:0
+    species:
+    - Tajaran

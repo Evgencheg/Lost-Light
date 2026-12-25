@@ -124,6 +124,11 @@
     - shader: StencilClear
       sprite: Mobs/Species/Human/parts.rsi
       state: l_leg
+    # LP edit start
+    - map: [ "breast" ]
+    - map: [ "underwear" ]
+    - map: [ "socks" ]
+    # LP edit end
     - map: [ "jumpsuit" ]
     - map: [ "enum.HumanoidVisualLayers.Handcuffs" ] # Doesn't work atm, but who knows in the future.
       color: "#ffffff"
