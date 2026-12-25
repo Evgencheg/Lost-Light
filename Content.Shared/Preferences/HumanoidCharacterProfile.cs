@@ -68,7 +68,7 @@ namespace Content.Shared.Preferences
         private Dictionary<string, RoleLoadout> _loadouts = new();
 
         [DataField]
-        public string Name { get; set; } = "John Doe";
+        public string Name { get; set; } = "Джон Доу"; // LP edit
 
         [DataField]
         public string Voice { get; set; } = "";

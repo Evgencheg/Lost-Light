@@ -3,7 +3,6 @@
 - type: !PartialOnly job
   id: !type:CreateVariants
     values:
-    - Assistant
     - AssistantManager
     - AtmosphericTechnician
     - Bartender

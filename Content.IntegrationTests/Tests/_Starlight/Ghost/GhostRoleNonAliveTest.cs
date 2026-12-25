@@ -17,19 +17,19 @@ public sealed class GhostRoleNonAliveTest : GameTest
 
     [TestPrototypes]
     private const string Prototypes = $"""
-        - type: entity
-          id: {TakeoverMobProtoId}
-          components:
-          - type: MindContainer
-          - type: GhostRole
-          - type: GhostTakeoverAvailable
-          - type: MobState
+        -   type: entity
+            id: {TakeoverMobProtoId}
+            components:
+            - type: MindContainer
+            - type: GhostRole
+            - type: GhostTakeoverAvailable
+            - type: MobState
 
-        - type: entity
-          id: {PlainMobProtoId}
-          components:
-          - type: MindContainer
-          - type: MobState
+        -   type: entity
+            id: {PlainMobProtoId}
+            components:
+            - type: MindContainer
+            - type: MobState
         """;
 
     public override PoolSettings PoolSettings => new() { Dirty = true };
