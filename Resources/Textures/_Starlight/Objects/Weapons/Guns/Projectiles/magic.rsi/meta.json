@@ -1,35 +1,72 @@
 {
-    "version": 1,
-    "license": "CC-BY-SA-3.0",
-    "copyright": "Romero/Littlement",
-    "size": {
-        "x": 32,
-        "y": 32
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Romero/Littlement",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "firebolt"
     },
-    "states": [
-        {
-            "name": "firebolt"
-        },
-        {
-            "name": "fireorb"
-        },
-        {
-            "name": "firearrow"
-        },
-        {
-            "name": "iceshard"
-        },
-        {
-            "name": "iceorb",
-            "delays": [
-                [
-                    0.5,
-                    0.5
-                ]
+    {
+      "name": "fireorb"
+    },
+    {
+      "name": "firearrow"
+    },
+    {
+      "name": "iceshard"
+    },
+    {
+      "name": "iceorb",
+      "delays": [
+       [
+        0.5,
+        0.5
+        ]
+       ]
+    },
+    {
+      "name": "eruptionbomb"
+    },
+    {
+      "name": "soulfrag"
+    },
+    {
+      "name": "orbknives",
+      "delays": [
+       [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+        ]
+       ]
+    },
+    {
+      "name": "soulknives",
+      "delays": [
+       [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+        ]
+       ]
+    },
+    {
+      "name": "speardown",
+      "delays": [
+       [
+        1,
+        1
+       ]
             ]
-        },
-        {
-            "name": "eruptionbomb"
-        }
-    ]
+     },
+    {
+      "name": "spearup"
+    }
+  ]
 }
