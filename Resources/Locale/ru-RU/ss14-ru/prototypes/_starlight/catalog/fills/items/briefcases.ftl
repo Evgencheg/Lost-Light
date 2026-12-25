@@ -15,3 +15,5 @@ ent-BriefcaseWeaponDMRFilled = защищённый кейс эстока
 ent-ClothingNeckExplosiveCollarBox = защищённый кейс взрывчатки
     .desc = { ent-BriefcaseWeaponSmall.desc }
     .suffix = { ent-BriefcaseWeaponSmall.suffix }
+ent-FultonBriefcase = { ent-BriefcaseBrown }
+    .desc = { ent-BriefcaseBrown.desc }

@@ -1,0 +1,9 @@
+ent-BaseMechElectronics = { ent-BaseElectronics }
+    .desc = { ent-BaseElectronics.desc }
+    .suffix = { ent-BaseElectronics.suffix }
+ent-RipleyCentralElectronics = центральный модуль управления Рипли
+    .desc = Центр управления электрооборудованием меха Рипли АВП.
+    .suffix = { ent-BaseMechElectronics.suffix }
+ent-RipleyPeripheralsElectronics = модуль управления периферией Рипли
+    .desc = Система управления электрической периферией меха Рипли АВП.
+    .suffix = { ent-BaseMechElectronics.suffix }

@@ -2,7 +2,7 @@ accent-german-words-1 = да
 accent-german-words-1-2 = ага
 accent-german-words-replace-1 = йа
 
-accent-german-words-2 = нет
+accent-german-words-2 = нету?
 accent-german-words-replace-2 = найн
 
 accent-german-words-3 = мой

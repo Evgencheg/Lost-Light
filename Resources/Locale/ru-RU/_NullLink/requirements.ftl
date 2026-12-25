@@ -12,6 +12,7 @@ requirements-playtime =
 roles-req-discord-starlight = 🌟 STARLIGHT 🌟
 
 roles-req-discord-wizden = Wizden
+roles-req-discord-rmc = RMC-14
 
 roles-req-mentor-roles = ментор
 roles-req-all-roles = стафф или ментор

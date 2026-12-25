@@ -61,3 +61,6 @@ research-technology-modular-hud-modules-medical-t2 = Медицинские мо
 research-technology-vehicle-basic-parts = Базовые детали транспорта
 research-technology-vehicle-advanced-parts = Продвинутые детали транспорта
 research-technology-vehicle-security-parts = Детали транспорта СБ
+
+# Mechs
+research-technology-ripley-aplu = Рипли АВП

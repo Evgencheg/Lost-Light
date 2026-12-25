@@ -64,6 +64,7 @@ flavor-complex-uranium-ice-cream = как тошнотворное зелёно�
 flavor-complex-vox-ice-cream = как свежая мята и слабое послевкусие сварочной жидкости
 flavor-base-cinnamon = с корицей
 flavor-complex-sawian-blood = как наука и отсутствие этики
+flavor-complex-xeno-egg = в основном как ночь... в основном
 
 # Milks
 flavor-complex-chocolate-milk = как шоколадное молоко

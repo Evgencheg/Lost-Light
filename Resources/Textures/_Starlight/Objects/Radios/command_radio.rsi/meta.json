@@ -9,19 +9,19 @@
     "states": [
         {
             "name": "base",
-			"copyright": "Made by Romero/Littlemen"
+            "copyright": "Made by Romero/Littlemen"
         },
         {
             "name": "listen",
-			"copyright": "Made by Romero/Littlemen"
+            "copyright": "Made by Romero/Littlemen"
         },
         {
             "name": "talk",
-			"copyright": "Made by Romero/Littlemen"
+            "copyright": "Made by Romero/Littlemen"
         },
         {
             "name": "both",
-			"copyright": "Made by Romero/Littlemen"
+            "copyright": "Made by Romero/Littlemen"
         }
     ]
 }

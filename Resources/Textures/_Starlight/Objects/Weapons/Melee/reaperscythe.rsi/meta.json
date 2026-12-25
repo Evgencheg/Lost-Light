@@ -9,39 +9,37 @@
     "states": [
         {
             "name": "icon",
-			"copyright": "Romero/Littlemen"
+            "copyright": "Romero/Littlemen"
         },
         {
             "name": "inhand-left",
             "directions": 4,
-			"copyright": "Romero/Littlemen"
+            "copyright": "Romero/Littlemen"
         },
         {
             "name": "inhand-right",
             "directions": 4,
-			"copyright": "Romero/Littlemen"
-
+            "copyright": "Romero/Littlemen"
         },
         {
             "name": "wielded-inhand-left",
             "directions": 4,
-			"copyright": "Romero/Littlemen"
+            "copyright": "Romero/Littlemen"
         },
         {
             "name": "wielded-inhand-right",
             "directions": 4,
-			"copyright": "Romero/Littlemen"
-
+            "copyright": "Romero/Littlemen"
         },
         {
             "name": "equipped-BACKPACK",
             "directions": 4,
-			"copyright": "Romero/Littlemen"
+            "copyright": "Romero/Littlemen"
         },
         {
             "name": "equipped-SUITSTORAGE",
             "directions": 4,
-			"copyright": "Romero/Littlemen"
+            "copyright": "Romero/Littlemen"
         }
     ]
 }

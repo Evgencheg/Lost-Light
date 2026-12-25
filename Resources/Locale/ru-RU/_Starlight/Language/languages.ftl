@@ -39,6 +39,9 @@ language-Nekomimetic-description = Случайному наблюдателю �
 language-Draconic-name = Драконий
 language-Draconic-description = Общий язык ящеролюдей, состоящий из свистящего шипения и трескотни.
 
+language-RunicDraconic-name = Рунический драконий
+language-RunicDraconic-description = Язык истинных драконов. Каждая руна передаёт и звук, и то, как говорящий должен направить дыхание. На освоение рун уходят годы усердия. Говорят, правильно произносить их могут лишь потомки драконьего народа.
+
 language-ScurretSign-name = Знаки скуррета
 language-ScurretSign-description = Вава! Тайные знаки, позволяющие вам понимать своих собратьев-скурретов!
 
@@ -168,3 +171,6 @@ language-Penguin-description = Кррря!
 
 language-Spore-name = Споры
 language-Spore-description = Общение посредством грибных спор.
+
+language-Phibia-name = Фибия
+language-Phibia-description = Язык амфибий. На нём говорят хрупкие потомки тех ящеролюдей, что ушли в реки и океаны, не желая навсегда привязывать себя к суше и звёздам.

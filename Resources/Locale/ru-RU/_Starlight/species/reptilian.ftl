@@ -7,6 +7,9 @@ thick-scales-remote-blocked-attacker = Это не может пробить т�
 thick-scales-examine = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } [color=#8fbc8f]толстую чешую[/color], которую быстрой игле не пробить.
 thick-scales-examine-port-installed = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } [color=#8fbc8f]толстую чешую[/color], но также { CONJUGATE-HAVE($target) } установленный [color=#9dc6cf]инъекционный порт[/color].
 
+## Porous skin
+porous-syringe-faster = Игла входит в кожу { $target } с пугающей лёгкостью...
+
 ## Fire breath
 
 fire-breath-too-hungry = Вы слишком голодны, чтобы разжечь пламя.

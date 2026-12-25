@@ -30,5 +30,13 @@ construction-recipe-cell-bars-end = прутья камеры (концевые)
 construction-recipe-cell-bars-gate = прутья камеры (ворота)
 construction-recipe-cell-bars-broken = прутья камеры (сломанные)
 
+construction-recipe-shuttle-window-diagonal = окно шаттла (диагональное)
+construction-recipe-mining-window-diagonal = окно шахтёрского шаттла (диагональное)
+construction-recipe-mining-window = окно шахтёрского шаттла
+construction-recipe-mining-wall = стена шахтёрского шаттла
+construction-recipe-diagonal-mining-wall = стена шахтёрского шаттла (диагональная)
+construction-recipe-diagonal-reinforced-wall = укреплённая стена (диагональная)
+construction-recipe-diagonal-solid-wall = обычная стена (диагональная)
+
 ## Lights
 construction-recipe-floor-light = напольный светильник

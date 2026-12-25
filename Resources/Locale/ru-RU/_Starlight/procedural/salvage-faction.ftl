@@ -4,3 +4,4 @@ salvage-faction-worms = Черви
 salvage-faction-elder = [REDACTED]
 salvage-faction-silicon = Заброшенные синтетики
 salvage-faction-argocyte = Аргоциты
+salvage-faction-hive = Улей ксенонидов

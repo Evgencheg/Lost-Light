@@ -1,4 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
+using System.Diagnostics.CodeAnalysis;
 using Content.Shared._FarHorizons.Tools.HandheldRadio;
 using Content.Shared._Starlight.Language;
 using Content.Shared._Starlight.Radio;

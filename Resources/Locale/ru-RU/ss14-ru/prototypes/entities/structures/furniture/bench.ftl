@@ -3,4 +3,4 @@ ent-BenchComfy = удобная скамейка
     .suffix = Метаморфная
 ent-BenchColorfulComfy = { ent-BenchComfy }
     .desc = Скамейка с очень удобной спинкой.
-    .suffix = Одинарный, Цветной
+    .suffix = Цветная, метаморфная

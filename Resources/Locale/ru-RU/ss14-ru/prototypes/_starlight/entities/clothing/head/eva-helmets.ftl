@@ -12,3 +12,5 @@ ent-ClothingHeadHelmetsoftsuitWizardFire = капюшон пиромансера
     .desc = Капюшон из живого огня, пламя внутри смотрит на вас.
 ent-ClothingHeadHelmetsoftsuitWizardFrost = капюшон криомансера-волшебника
     .desc = Капюшон из волшебного льда, самый холодный взгляд пронзает вашу душу.
+ent-ClothingHeadHelmetsoftsuitWizardDark = тёмный капюшон волшебника
+    .desc = Капюшон из древней ткани. Тень внутри кажется бездонной.

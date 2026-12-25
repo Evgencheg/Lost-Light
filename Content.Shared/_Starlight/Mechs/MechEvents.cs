@@ -43,4 +43,3 @@ public enum MechAssemblyVisuals : byte
 
 [Serializable, NetSerializable]
 public sealed partial class MechClampGrabDoAfterEvent : SimpleDoAfterEvent;
-

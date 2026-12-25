@@ -12,5 +12,5 @@ species-name-shadekin = Теневик
 species-name-thaven = Тавен
 species-name-rodentia = Мышинец
 species-name-experiment = Эксперимент
-
+species-name-amphibii = Амфибия
 species-name-sawian = Савиан

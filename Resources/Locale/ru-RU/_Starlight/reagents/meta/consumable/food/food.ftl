@@ -25,5 +25,8 @@ reagent-physical-desc-cinnamon = с корицей
 reagent-name-stellibininsyrup = сироп стеллибинина
 reagent-desc-stellibininsyrup = Как лекарство хуже, но, добавленный в еду, предотвращает отравление теобромином и аллицином. Метаболизируется медленно.
 
+reagent-name-xenoegg = желток яйца ксено
+reagent-desc-xenoegg = Вязкая слизь, запах которой обжигает нос.
+
 reagent-name-menthol = ментол
 reagent-desc-menthol = Холодящее вещество, получаемое из мяты. Говорят, если смешать его с капсаицином, они нейтрализуют друг друга.

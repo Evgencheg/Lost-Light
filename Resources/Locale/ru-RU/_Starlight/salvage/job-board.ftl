@@ -13,6 +13,8 @@ salv-job-board-name-BountySalvageKeg = Бочонок с ядерной бомб
 salv-job-board-name-BountySalvageCloning = Плата клонирования
 salv-job-board-name-BountySalvageDragon = Мясо дракона
 salv-job-board-name-BountySalvageAKMS = АКМС
+salv-job-board-name-BountySalvageXeno = Трупы ксено из улья
+salv-job-board-name-BountySalvageXenoOmelette = Ксеноомлет
 
 bounty-description-salvage-raw-xeno-meat = Современный Железный шеф запросил уникальные белки, чтобы создать новое коронное блюдо. Давайте отправим им лучшее, что найдём!
 bounty-description-salvage-abyssium-ore = Мы слышали о существовании в секторе руды абиссия. Наша команда хочет, чтобы вы добыли немного для испытаний.
@@ -28,3 +30,5 @@ bounty-description-salvage-keg = Скоро ежегодное совещани�
 bounty-description-salvage-weapons = Все исследовательские данные по Финке, Макарову и Мосину недавно загадочным образом уничтожены. Добудьте образцы, чтобы мы восстановили информацию.
 bounty-description-salvage-mop = Уборщики ITG не справляются с наплывом бардака на АТС и шаттлах. Либо перестаньте свинячить, либо достаньте им швабру!
 bounty-description-salvage-protolathe = Местному производственному центру Вулкан не хватает ключевой технологии для выпуска модкитов. Помогите им помочь нам!
+bounty-description-salvage-xenos = МТГ нужны доказательства зачистки улья. Личинки, охотники — неважно, просто привезите трупы.
+bounty-description-salvage-xeno-omelette = Координатор местного объекта умирает с голоду. Доставьте блюдо, которое он не забудет.

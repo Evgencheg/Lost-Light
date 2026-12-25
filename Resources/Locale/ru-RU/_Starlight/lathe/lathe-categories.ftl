@@ -17,3 +17,4 @@ lathe-category-communication = Связь
 
 lathe-category-silicon = Силиконы
 lathe-category-eyewear = Очки
+lathe-category-mechs = Мехи

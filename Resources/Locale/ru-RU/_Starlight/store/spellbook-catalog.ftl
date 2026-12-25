@@ -64,3 +64,42 @@ spellbook-icepillars-desc = Призывает перед вами ряд дов
 
 spellbook-eruption-name = Извержение
 spellbook-eruption-desc = Призовите руну, которая через 2 секунды начнёт выпускать огненные осколки на большой площади.
+
+spellbook-soulmancer-name = Путь душеманта
+spellbook-soulmancer-desc = Набор брони и заклинаний для самых жестоких исследователей души. Боль и смерть — ваши обеты, и вам предстоит вкусить и того, и другого.
+
+spellbook-summoncursedskull-name = Призыв проклятого черепа
+spellbook-summoncursedskull-desc = Призовите проклятый череп, который найдёт ближайшую цель и взорвётся при касании, оглушив её.
+
+spellbook-soulknives-name = Руна рассечения
+spellbook-soulknives-desc = Призовите несколько сфер, которые, зарядившись, превратятся во вращающиеся эфирные ножи.
+
+spellbook-scythe-name = Коса жнеца
+spellbook-scythe-desc = Гигантская коса, заточенная душами истязаемых. Она жаждет лишь одного — стать ещё острее.
+
+spellbook-impale-name = Пронзание
+spellbook-impale-desc = Призовите крестом несколько копий, которые пронзят всех, кто там стоит.
+
+spellbook-shadowpassage-name = Теневой проход
+spellbook-shadowpassage-desc = Вперьте взгляд в стены перед собой — и они обратятся в ничто.
+
+spellbook-annihilation-name = Великая руна аннигиляции
+spellbook-annihilation-desc = Воплотите свою бездонную злобу в руне, которая уничтожит всё внутри себя. На вас она не действует.
+
+spellbook-fogcloud-name = Облако тумана
+spellbook-fogcloud-desc = Призовите облако тумана, которое закрывает обзор и медленно расползается само.
+
+spellbook-harmcurse-name = Проклятие вреда
+spellbook-harmcurse-desc = Призовите тотем порчи, который стреляет во всех, до кого дотянется.
+
+spellbook-gravityrune-name = Руна гравитации
+spellbook-gravityrune-desc = Призовите руну, которая притягивает всё вокруг. Не стойте рядом!
+
+spellbook-slowcurse-name = Проклятие замедления
+spellbook-slowcurse-desc = Призовите тотем порчи, который постоянно оплетает всё вокруг паутиной душ. Душемантам вроде вас она не страшна.
+
+spellbook-shadowjaunt-name = Теневая прогулка
+spellbook-shadowjaunt-desc = Обернитесь бесплотной тенью и проходите сквозь стены!
+
+spellbook-shadowboon-name = Теневое благословение
+spellbook-shadowboon-desc = Набор чар, которые душемант накладывает на себя перед битвой.

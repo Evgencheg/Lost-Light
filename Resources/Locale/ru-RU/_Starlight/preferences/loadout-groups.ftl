@@ -142,6 +142,9 @@ loadout-group-performer-outerclothing = Артист, верхняя одежд�
 
 loadout-group-lawyer-shoes = Адвокат, обувь
 
+loadout-group-radiohost-disks = Виниловые пластинки
+loadout-group-radiohost-ads = Реклама
+
 # Engineering
 loadout-group-atmospheric-technician-id = Атмосферный техник, ID
 

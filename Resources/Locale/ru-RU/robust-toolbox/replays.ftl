@@ -58,6 +58,7 @@ cmd-replay-recording-stats-result = Длительность: { $time } мин, 
 
 # Time Control UI
 replay-time-box-scrubbing-label = Динамическая перемотка
+replay-time-box-time-scale-label = Speed: { $speed }x
 replay-time-box-replay-time-label = Время записи: { $current } / { $end }  ({ $percentage }%)
 replay-time-box-server-time-label = Время сервера: { $current } / { $end }
 replay-time-box-index-label = Индекс: { $current } / { $total }

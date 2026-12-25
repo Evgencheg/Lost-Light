@@ -221,3 +221,6 @@ uplink-suspicious-trenchcoat-desc = Бронированный тренч, ук�
 
 uplink-evil-synthesizer-name = Синтезатор Синдиката
 uplink-evil-synthesizer-desc = Идеальный инструмент, чтобы озвучивать ваши коварные планы.
+
+uplink-fulton-briefcase-name = Чемодан с фултонами
+uplink-fulton-briefcase-desc = 5 фултонов и 1 маяк. Раскрыть весь их потенциал могут только лучшие агенты.

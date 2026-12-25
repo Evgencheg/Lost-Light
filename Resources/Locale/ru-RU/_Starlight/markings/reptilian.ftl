@@ -23,3 +23,20 @@ marking-LizardSnoutEasternDragonUsiki-eastern_dragon_usiki = Усы
 
 marking-LizardHeadGuilmon = Морда ящера (гилмон)
 marking-LizardHeadGuilmon-guilmon = Морда гилмона
+
+# Dilo markings
+marking-LizardFrillsLargeFan = Унатх, воротник (Дилофозавр, большой)
+marking-LizardFrillsLargeFan-frills_largefan_base = Основа
+marking-LizardFrillsLargeFan-frills_largefan_overlay = Наложение
+
+# Axolotl Markings
+marking-LizardGillsFan = Жабры амфибии (веерные)
+marking-LizardGillsFan-gills_aquaticfan_fluff = Бахрома жабр
+marking-LizardGillsFan-gills_aquaticfan_solid = Ветви жабр
+
+marking-LizardGillsPointy = Жабры амфибии (острые)
+marking-LizardGillsPointy-gills_aquaticpointy_fluff = Бахрома жабр
+marking-LizardGillsPointy-gills_aquaticpointy_solid = Ветви жабр
+
+marking-GillsWooper = Жабры вупера
+marking-GillsWooper-gills_wooper = Жабры вупера

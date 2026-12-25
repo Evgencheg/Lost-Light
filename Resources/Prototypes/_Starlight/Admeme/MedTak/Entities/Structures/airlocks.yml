@@ -63,4 +63,3 @@
         board: [ DoorElectronicsMedTak ]
     - type: Wires
       layoutId: AirlockMedTak
-

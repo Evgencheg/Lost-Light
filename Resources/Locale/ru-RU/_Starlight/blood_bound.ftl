@@ -12,11 +12,12 @@ blood-bound-round-end = [color=white]{ CAPITALIZE($name) }[/color] ([color=gray]
 blood-bound-recruiter-greeting =
     Вы — связанный кровью.
     Вам дана способность скрепить кровавой клятвой одного из членов экипажа.
-    Используйте её с умом и выполните цели, которые поставили перед вами Дети Нар'Си.
+    Ищите значок над членами экипажа, которые могут присоединиться к вашей клятве.
+    Используйте эту способность с умом и выполните цели, которые поставили перед вами Дети Нар'Си.
 
 blood-bound-role-greeting =
     Вы принесли кровавую клятву.
-    Слушайте своего напарника по клятве и помогайте ему достигать его целей.
+    У вас с напарником по клятве одни и те же цели. Выполняйте их сообща.
 
 blood-bound-briefing = Действуйте сообща с напарником по клятве, чтобы выполнить все свои цели.
 
@@ -30,8 +31,8 @@ blood-bound-convert-failed-shielded = Разум { $converted } слишком �
 blood-bound-convert-failed-dead = { CAPITALIZE($converted) } мёртв
 blood-bound-convert-failed-preference = Разум { $converted } не поддаётся обращению
 
-blood-bound-convert-convertible = { CAPITALIZE($converted) } можно обратить
 blood-bound-conversion-popup = { CAPITALIZE($converter) } крепко хватает { $converted } и вырезает глубокие символы на руках.
+blood-bound-partner-departed = Ваш напарник по клятве покинул вас. Ваши цели остаются в силе, и вы можете привести к клятве нового напарника.
 
 guide-entry-blood-bound = Связанный кровью
 
@@ -42,7 +43,12 @@ roles-antag-blood-bound-objective = Во имя Нар'Си действуйте
 
 blood-bound-convert-failed-bound = Вы уже принесли кровавую клятву.
 
-objective-condition-blood-bound-progress-title = Помогите { $targetName } достичь его целей.
+objective-condition-blood-bound-cannibalism = Съешьте { $count } { $count ->
+    [one] порцию
+    [few] порции
+    *[other] порций
+} мяса разумных существ.
+objective-condition-blood-bound-cannibalism-description = Нам нужно есть органы, части тела или мясо разных людей либо разные блюда из мяса разумных существ.
 
 objective-condition-blood-bound-steal-description = Нам нужно добыть: { $itemName }.
 objective-condition-blood-bound-steal-multiply-description = Нам нужно добыть: { $itemName } (количество: { $count }).

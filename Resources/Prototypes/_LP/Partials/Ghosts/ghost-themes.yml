@@ -13,6 +13,8 @@
     - WalkerTheme
     - ShadowDemon
     - WizdenCarp
+    - RmcMarine
+    - RmcXenoid
     - Bowmon
     - Metroid
     - Imp
@@ -45,6 +47,7 @@
     - Blazeit
     - Funkypurp
     - Moth
+    - Retro
   category: LPGhostPublic
 
 - type: !PartialOnly ghostTheme

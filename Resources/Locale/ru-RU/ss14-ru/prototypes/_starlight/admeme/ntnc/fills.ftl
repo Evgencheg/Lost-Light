@@ -1,6 +1,3 @@
-ent-ClothingBeltNTNCRigFilledMed = { ent-ClothingBeltNTNCRig }
-    .desc = { ent-ClothingBeltNTNCRig.desc }
-    .suffix = Заполненный
 ent-ClothingBeltNTNCRigMarineFilled = { ent-ClothingBeltNTNCRig }
     .desc = { ent-ClothingBeltNTNCRig.desc }
     .suffix = Заполненный
